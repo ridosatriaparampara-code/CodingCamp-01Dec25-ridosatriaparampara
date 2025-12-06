@@ -1,0 +1,239 @@
+/* ---------- GLOBAL ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  background-color: #f7f7f7;
+  color: #222;
+  line-height: 1.6;
+}
+
+.section {
+  padding: 60px 8%;
+  background-color: #fff;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.section h2 {
+  margin-bottom: 24px;
+  font-size: 28px;
+}
+
+/* ---------- NAVBAR ---------- */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 12px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar__logo {
+  font-weight: 700;
+}
+
+.navbar__menu a {
+  margin-left: 16px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+.navbar__menu a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- HERO ---------- */
+.section--hero {
+  background-color: #fafafa;
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+}
+
+.hero__content h1 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.hero__content p {
+  margin-bottom: 16px;
+  max-width: 480px;
+}
+
+/* ---------- BUTTON ---------- */
+.btn {
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 4px;
+  background-color: #222;
+  color: #fff;
+  font-size: 14px;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn--full {
+  width: 100%;
+}
+
+/* ---------- HQ SECTION ---------- */
+.section--hq {
+  text-align: center;
+}
+
+.hq__list {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 24px;
+}
+
+.hq__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 14px;
+}
+
+.hq__circle {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 2px solid #444;
+  margin-bottom: 8px;
+}
+
+/* ---------- PROFILE SECTION ---------- */
+.section--profile {
+  background-color: #fdfdfd;
+}
+
+.profile__banner {
+  padding: 40px 20px;
+  background-color: #eaeaea;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.profile__content {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  font-size: 14px;
+}
+
+.profile__content h3 {
+  margin-bottom: 8px;
+}
+
+/* ---------- PORTFOLIO ---------- */
+.section--portfolio {
+  background-color: #ffffff;
+}
+
+.portfolio__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.portfolio__card {
+  border: 1px solid #e0e0e0;
+  padding: 16px;
+  border-radius: 4px;
+  background-color: #fafafa;
+}
+
+.portfolio__card h3 {
+  margin-bottom: 6px;
+}
+
+/* ---------- MESSAGE SECTION ---------- */
+.section--message {
+  background-color: #fdfdfd;
+}
+
+.message__wrapper {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 32px;
+}
+
+.message__form label {
+  display: block;
+  margin-bottom: 14px;
+  font-size: 14px;
+}
+
+.message__form input,
+.message__form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.error {
+  display: block;
+  color: #d10000;
+  font-size: 11px;
+  margin-top: 2px;
+  min-height: 14px;
+}
+
+.message__result {
+  border: 1px solid #e0e0e0;
+  background-color: #fafafa;
+  padding: 16px;
+  font-size: 14px;
+}
+
+/* ---------- FOOTER ---------- */
+.footer {
+  text-align: center;
+  padding: 16px;
+  font-size: 12px;
+  color: #666;
+  background-color: #ffffff;
+}
+
+/* ---------- RESPONSIVE DESIGN ---------- */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar__menu {
+    margin-top: 8px;
+  }
+
+  .section {
+    padding: 40px 5%;
+  }
+
+  .hq__list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .profile__content,
+  .portfolio__grid,
+  .message__wrapper {
+    grid-template-columns: 1fr;
+  }
+}

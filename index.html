@@ -1,28 +1,158 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio Rido</title>
-
-    <!--CSS External-->
-    <link rel="stylesheet" href="css\style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Company Profile - Portfolio Website</title>
+  <link rel="stylesheet" href="css/style.css" />
 </head>
-
 <body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="navbar__logo">My Website</div>
+    <nav class="navbar__menu">
+      <a href="#home">Home</a>
+      <a href="#profile">Our Profile</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#message">Message Us</a>
+    </nav>
+  </header>
 
-    <!-- Header -->
-     <header></header>
-    
-     <!-- Main -->
-     <main></main>
+  <!-- HOME / HERO -->
+  <section id="home" class="section section--hero">
+    <div class="hero__content">
+      <h1>
+        Hi <span id="user-name">There</span>, Welcome To Website
+      </h1>
+      <p>Ini adalah website sederhana company profile.</p>
+      <button id="change-name-btn" class="btn">
+        Ganti Nama Sapaan
+      </button>
+    </div>
+  </section>
 
-     <!-- Footer -->
-     <footer></footer>
+  <!-- OUR HEADQUARTER -->
+  <section class="section section--hq">
+    <h2>Our Headquarter</h2>
+    <div class="hq__list">
+      <div class="hq__item">
+        <div class="hq__circle"></div>
+        <p>Jakarta</p>
+      </div>
+      <div class="hq__item">
+        <div class="hq__circle"></div>
+        <p>Bandung</p>
+      </div>
+      <div class="hq__item">
+        <div class="hq__circle"></div>
+        <p>Surabaya</p>
+      </div>
+    </div>
+  </section>
 
-<!--JS External-->
-    <script src="js/script.js"></script>
+  <!-- OUR PROFILE -->
+  <section id="profile" class="section section--profile">
+    <div class="profile__banner">
+      <h2>About Our Company</h2>
+    </div>
+
+    <div class="profile__content">
+      <div class="profile__about">
+        <h3>About the Company</h3>
+        <p>
+          Kami adalah perusahaan teknologi yang berfokus pada solusi digital
+          untuk bisnis modern. Kami membantu klien membangun produk web dan
+          aplikasi yang cepat, aman, dan mudah digunakan.
+        </p>
+      </div>
+      <div class="profile__vision">
+        <h3>Vision</h3>
+        <p>
+          Menjadi partner teknologi terpercaya yang memberikan dampak positif
+          bagi jutaan pengguna di Indonesia.
+        </p>
+      </div>
+      <div class="profile__mission">
+        <h3>Mission</h3>
+        <ul>
+          <li>Menyediakan layanan pengembangan software yang berkualitas.</li>
+          <li>Mengutamakan pengalaman pengguna di setiap produk.</li>
+          <li>Mendukung transformasi digital UMKM dan korporasi.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio" class="section section--portfolio">
+    <h2>Our Portfolio</h2>
+    <div class="portfolio__grid">
+      <div class="portfolio__card">
+        <h3>Project A</h3>
+        <p>Website e-commerce untuk brand fashion lokal.</p>
+      </div>
+      <div class="portfolio__card">
+        <h3>Project B</h3>
+        <p>Aplikasi dashboard untuk monitoring penjualan.</p>
+      </div>
+      <div class="portfolio__card">
+        <h3>Project C</h3>
+        <p>Landing page campaign produk digital.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MESSAGE US -->
+  <section id="message" class="section section--message">
+    <h2>Message Us</h2>
+    <div class="message__wrapper">
+      <!-- FORM -->
+      <form id="message-form" class="message__form" novalidate>
+        <label>
+          Name
+          <input type="text" id="name" placeholder="Your Name" />
+          <span class="error" id="name-error"></span>
+        </label>
+
+        <label>
+          Email
+          <input type="email" id="email" placeholder="example@mail.com" />
+          <span class="error" id="email-error"></span>
+        </label>
+
+        <label>
+          Phone Number
+          <input type="tel" id="phone" placeholder="081234567890" />
+          <span class="error" id="phone-error"></span>
+        </label>
+
+        <label>
+          Message
+          <textarea id="message-input" rows="4"
+            placeholder="Type your message here..."></textarea>
+          <span class="error" id="message-error"></span>
+        </label>
+
+        <button type="submit" class="btn btn--full">Submit</button>
+      </form>
+
+      <!-- RESULT -->
+      <div class="message__result">
+        <h3>Current Info</h3>
+        <p><strong>Current time:</strong> <span id="current-time">-</span></p>
+        <p><strong>Name:</strong> <span id="result-name">-</span></p>
+        <p><strong>Email:</strong> <span id="result-email">-</span></p>
+        <p><strong>Phone:</strong> <span id="result-phone">-</span></p>
+        <p><strong>Message:</strong></p>
+        <p id="result-message">-</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Created by RevoU Participant</p>
+  </footer>
+
+  <script src="js/script.js"></script>
 </body>
-
 </html>
